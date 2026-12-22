@@ -18,23 +18,27 @@
 
 ---
 
-## GitHub Stats
+## Commit Activity
 
 <p align="center">
   <img
-    src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=kingcanvas&theme=midnight_purple"
-    alt="GitHub Profile Details"
+    src="https://github-readme-streak-stats.herokuapp.com/?user=kingcanvas&theme=transparent&hide_border=true&ring=A855F7&fire=C084FC&currStreakLabel=C084FC&sideLabels=E9D5FF&dates=A855F7&currStreakNum=FFFFFF&sideNums=FFFFFF"
+    alt="GitHub Streak"
   />
 </p>
 
----
-
-## Contribution Graph
-
 <p align="center">
   <img
-    src="https://github-readme-activity-graph.vercel.app/graph?username=kingcanvas&bg_color=0D1117&color=C084FC&title_color=C084FC&line=A855F7&point=E9D5FF&area=true&area_color=7E22CE&hide_border=true"
-    alt="Contribution Graph"
+    src="https://img.shields.io/github/followers/kingcanvas?style=for-the-badge&labelColor=7E22CE&color=A855F7&label=FOLLOWERS"
+    alt="Followers"
+  />
+  <img
+    src="https://img.shields.io/github/stars/kingcanvas?style=for-the-badge&labelColor=7E22CE&color=A855F7&label=STARS"
+    alt="Total Stars"
+  />
+  <img
+    src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2Fkingcanvas&query=%24.public_repos&label=PUBLIC%20REPOS&style=for-the-badge&labelColor=7E22CE&color=A855F7"
+    alt="Public Repos"
   />
 </p>
 
